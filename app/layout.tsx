@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Discord Live Count',
     siteName: 'discord-live-members-count-bot',
-    url: 'https://discord-live-members-count-badge.vercel.app/',
+    url: 'https://discord-live-members-count-badge.tryeasel.app/',
     description:
       'Add beautiful, real-time Discord member count badges to your GitHub README',
     type: 'website',
