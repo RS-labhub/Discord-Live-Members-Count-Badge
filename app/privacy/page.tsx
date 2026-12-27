@@ -95,9 +95,9 @@ export default function PrivacyPolicy() {
                 <section className="space-y-3">
                   <h2 className="text-xl font-semibold text-slate-900">5. Third-Party Services</h2>
                   <p>
-                    The Service relies on the Discord API to retrieve member data and is hosted on Vercel. We also use
-                    Vercel Analytics for aggregate, anonymized traffic statistics. These providers process data according
-                    to their own privacy policies.
+                    Easel hosts the Service. We use the Discord API to retrieve member data and Vercel Analytics
+                    for aggregate, anonymized traffic statistics. These providers process data according to their
+                    own privacy policies.
                   </p>
                 </section>
 

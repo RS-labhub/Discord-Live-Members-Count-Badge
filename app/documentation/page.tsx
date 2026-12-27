@@ -60,11 +60,11 @@ export default function Documentation() {
 
   const deploymentOptions = [
     {
-      name: "Vercel",
-      description: "Deploy with one click to Vercel",
-      icon: "▲",
+      name: "Easel",
+      description: "Deploy your badge service to Easel",
+      icon: "E",
       color: "bg-black",
-      url: "https://vercel.com/new/clone",
+      url: "https://easel.sh",
     },
     {
       name: "Railway",

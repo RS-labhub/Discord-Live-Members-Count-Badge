@@ -14,7 +14,7 @@
 - **🔄 Real-time Updates** - Live member count with smart caching (5-minute intervals)
 - **👥 Multiple Badge Types** - Total members, human-only, or bot-only counts
 - **🛡️ Safe & Secure** - Uses Discord API's `with_counts=true` for public access
-- **⚡ Serverless Ready** - Deploy to Vercel, Railway, Render, or any platform
+- **⚡ Serverless Ready** - Deploy to Easel, Railway, or Render
 - **🎨 Fully Customizable** - Custom colors, labels, and scaling options
 - **📱 Mobile Responsive** - Optimized playground interface for all devices
 - **📦 Zero Config** - Just add your bot and start using
@@ -172,7 +172,7 @@ discord-live-members-badge/
 
 - Node.js 18+ 
 - Discord Bot Token
-- Serverless platform account (Vercel, Railway, etc.)
+- Serverless platform account (Easel, Railway, etc.)
 
 ### Environment Variables
 
