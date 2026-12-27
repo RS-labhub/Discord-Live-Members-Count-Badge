@@ -2,6 +2,10 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
     {
+      "source": "/",
+      "destination": "https://discord-live-members-count-badge.tryeasel.app/"
+    },
+    {
       "source": "/:path*",
       "destination": "https://discord-live-members-count-badge.tryeasel.app/:path*"
     }
